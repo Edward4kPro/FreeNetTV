@@ -1,0 +1,87 @@
+#EXTM3U
+#EXTINF:-1 group-title="FreeNetTV",SİRİUS HD TV
+https://streamsat.siriushdtv-onlineclap.workers.dev/siriustvhd.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SİRİUS WORLD CUP TV
+https://catcast.ismailturret.workers.dev/sirius-hdworldcup2026.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SİRİUS NATURE TV
+https://catcast.ismailturret.workers.dev/sirius-naturetv.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SİRİUS PLANET TV
+https://catcast.ismailturret.workers.dev/sirius-planettv.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SİRİUS KLASSIKA TV
+https://catcast.ismailturret.workers.dev/sirius_klassika_tv.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SIRIUS CITY TV
+https://catcast.ismailturret.workers.dev/sirius-citytv.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SIRIUS TAMAŞA TV
+https://catcast.ismailturret.workers.dev/sirius-tamasatv.m3u8
+#EXTINF:-1 group-title="FreeNetTV",FİX TV
+https://yayin.venomlink.com/live/mystream/main_stream.m3u8
+#EXTINF:-1 group-title="FreeNetTV",FILM BOX AZ
+https://livetvplus.online/FilmBox/watch.m3u8
+#EXTINF:-1 group-title="FreeNetTV",S-TV (LENKERAN)
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/serxantv.m3u8
+#EXTINF:-1 group-title="FreeNetTV",KİNO XİT AZƏRBAYCAN
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/kinoxitaz.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SİMA TV
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/simatvaz.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SIMA-1 TV
+http://217.117.29.109/simatv1/stream.m3u8
+#EXTINF:-1 group-title="FreeNetTV",HACIQABUL TV
+http://217.117.29.109/haciqabultv/stream.m3u8
+#EXTINF:-1 group-title="FreeNetTV",ESMA TV
+http://217.117.29.109/esma-tv/stream.m3u8
+
+#EXTINF:-1 group-title="FreeNetTV",MEHZAM TV (LENKERAN)
+http://165.140.240.173/live/kanal.m3u8
+#EXTINF:-1 group-title="FreeNetTV",MEHZAM PLUS
+https://mehzamplus.zemmedya.online/hls/yayin/index.m3u8
+
+#EXTINF:-1 group-title="FreeNetTV",Rihat TV (ENG)
+http://217.117.29.109/rihat-tv/stream.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Rihat TV (ZM)
+https://zemmedya.com/srs-hls/live/RihatTv.m3u8
+
+#EXTINF:-1 group-title="FreeNetTV",TV 36
+https://zemmedya.online/tv36/hls/yayin/index.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SHOW PLUS
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 group-title="FreeNetTV",GƏNCƏ TV
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1ganjatv.m3u8
+
+#EXTINF:-1 group-title="FreeNetTV",ŞABAN TV
+https://tv191.radyotelekom.com.tr:3996/stream/play.m3u8
+#EXTINF:-1 group-title="FreeNetTV",VİYANA TV
+http://nrttn172.kesintisizyayin.com:29010/nrttn/nrttn/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",İsviçre TV
+https://tivi44.ozelip.com:3269/stream/play.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SDM SİNEMA
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="FreeNetTV",TELEVOLE TV
+https://host.onlineradyotv.net:8081/televolemagazin/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="FreeNetTV",KRAL POP HD
+http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
+#EXTINF:-1 group-title="FreeNetTV",Power Turk HD TR
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Power Turk Slow TV HD
+https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Power Turk Taptaze HD
+https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Power Turk Akustik HD
+https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Power Love HD
+https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Power TV HD
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Power Dance FHD
+https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Number 1 Damar
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Number 1 Dance
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",SLOW KARADENIZ
+https://yayin.slowkaradeniztv.com:3390/hybrid/play.m3u8
+#EXTINF:-1 group-title="FreeNetTV",Первый музыкальный HD
+http://rtmp.one.by:2300
+#EXTINF:-1 group-title="FreeNetTV",Первый музыкальный HD BY
+http://rtmp.one.by:1300
+
