@@ -17,6 +17,8 @@ https://catcast.ismailturret.workers.dev/sirius-tamasatv.m3u8
 https://yayin.venomlink.com/live/mystream/main_stream.m3u8
 #EXTINF:-1 group-title="FreeNetTV",FILM BOX AZ
 https://livetvplus.online/FilmBox/watch.m3u8
+#EXTINF:-1 group-title="FreeNetTV",MOVIEMAX AZƏRBAYCAN
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/moviemaxaz.m3u8
 #EXTINF:-1 group-title="FreeNetTV",S-TV (LENKERAN)
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/serxantv.m3u8
 #EXTINF:-1 group-title="FreeNetTV",KİNO XİT AZƏRBAYCAN
