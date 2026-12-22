@@ -44,10 +44,24 @@ https://zemmedya.com/srs-hls/live/RihatTv.m3u8
 
 #EXTINF:-1 group-title="FreeNetTV",TV 36
 https://zemmedya.online/tv36/hls/yayin/index.m3u8
+#EXTINF:-1 group-title="FreeNetTV",AZBRAIN CINEMA
+http://80.69.59.104:8090/index.m3u8/ulduz-tv.m3u8
+
 #EXTINF:-1 group-title="FreeNetTV",SHOW PLUS
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 group-title="FreeNetTV",GƏNCƏ TV
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1ganjatv.m3u8
+
+#EXTINF:-1 group-title="FreeNetTV",AZBRAIN CINEMA
+http://80.69.59.104:8090/index.m3u8/ulduz-tv.m3u8
+#EXTINF:-1 group-title="FreeNetTV",MAX TV
+https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="FreeNetTV",MUSIC AZERBAIJAN
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",MUSIC AZERBAIJAN POP
+https://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/playlist.m3u8
+#EXTINF:-1 group-title="FreeNetTV",,MUSIC AZERBAIJAN INT
+https://azerbaijanmusic.zemmedya.online/hls/yayin/index.m3u8
 
 #EXTINF:-1 group-title="FreeNetTV",ŞABAN TV
 https://tv191.radyotelekom.com.tr:3996/stream/play.m3u8
