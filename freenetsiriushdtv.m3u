@@ -100,4 +100,5 @@ https://yayin.slowkaradeniztv.com:3390/hybrid/play.m3u8
 http://rtmp.one.by:2300
 #EXTINF:-1 group-title="FreeNetTV",Первый музыкальный HD BY
 http://rtmp.one.by:1300
-
+#EXTINF:-1 group-title="FreeNetTV",PL-UHD
+http://185.97.73.187:11000/play/planeta4k/index.m3u8
