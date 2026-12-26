@@ -58,7 +58,7 @@ https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
 https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
 #EXTINF:-1 group-title="FreeNetTV",MUSIC AZERBAIJAN POP
 https://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/playlist.m3u8
-#EXTINF:-1 group-title="FreeNetTV",,MUSIC AZERBAIJAN INT
+#EXTINF:-1 group-title="FreeNetTV",MUSIC AZERBAIJAN INT
 https://azerbaijanmusic.zemmedya.online/hls/yayin/index.m3u8
 
 #EXTINF:-1 group-title="FreeNetTV",ŞABAN TV
