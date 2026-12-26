@@ -23,12 +23,14 @@ https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/serxantv.m3u
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/kinoxitaz.m3u8
 #EXTINF:-1 group-title="FreeNetTV",SİMA TV
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/simatvaz.m3u8
-#EXTINF:-1 group-title="FreeNetTV",EGEMENLIK TV
+#EXTINF:-1 group-title="FreeNetTV",DG NET TV
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/dnet_eng.m3u8
 #EXTINF:-1 group-title="FreeNetTV",ESMA TV AZƏRBAYCAN
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/esma_eng.m3u8
 #EXTINF:-1 group-title="FreeNetTV",HACIQABUL TV AZƏRBAYCAN
 http://217.117.29.109/haciqabultv/stream.m3u8
+#EXTINF:-1 group-title="FreeNetTV",EGEMENLIK TV
+http://217.117.29.109/egemenli-k-mi-lleti-n-tv/stream.m3u8
 
 #EXTINF:-1 group-title="FreeNetTV",MEHZAM TV (LENKERAN)
 http://165.140.240.173/live/kanal.m3u8
