@@ -13,11 +13,9 @@ https://catcast.ismailturret.workers.dev/sirius_klassika_tv.m3u8
 https://catcast.ismailturret.workers.dev/sirius-citytv.m3u8
 #EXTINF:-1 group-title="FreeNetTV",SIRIUS TAMAŞA TV
 https://catcast.ismailturret.workers.dev/sirius-tamasatv.m3u8
-#EXTINF:-1 group-title="FreeNetTV",FİX TV
+#EXTINF:-1 group-title="FreeNetTV",FİX TV TR
 https://yayin.venomlink.com/live/mystream/main_stream.m3u8
-#EXTINF:-1 group-title="FreeNetTV",FILM BOX AZ
-https://livetvplus.online/FilmBox/watch.m3u8
-#EXTINF:-1 group-title="FreeNetTV",MOVIEMAX AZƏRBAYCAN
+#EXTINF:-1 group-title="FreeNetTV",CINEMAX AZƏRBAYCAN
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/moviemaxaz.m3u8
 #EXTINF:-1 group-title="FreeNetTV",S-TV (LENKERAN)
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/serxantv.m3u8
@@ -25,16 +23,16 @@ https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/serxantv.m3u
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/kinoxitaz.m3u8
 #EXTINF:-1 group-title="FreeNetTV",SİMA TV
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/simatvaz.m3u8
-#EXTINF:-1 group-title="FreeNetTV",SIMA-1 TV
-http://217.117.29.109/simatv1/stream.m3u8
-#EXTINF:-1 group-title="FreeNetTV",HACIQABUL TV
+#EXTINF:-1 group-title="FreeNetTV",DG NET TV
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/dnet_eng.m3u8
+#EXTINF:-1 group-title="FreeNetTV",ESMA TV AZƏRBAYCAN
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/esma_eng.m3u8
+#EXTINF:-1 group-title="FreeNetTV",HACIQABUL TV AZƏRBAYCAN
 http://217.117.29.109/haciqabultv/stream.m3u8
-#EXTINF:-1 group-title="FreeNetTV",ESMA TV
-http://217.117.29.109/esma-tv/stream.m3u8
 
 #EXTINF:-1 group-title="FreeNetTV",MEHZAM TV (LENKERAN)
 http://165.140.240.173/live/kanal.m3u8
-#EXTINF:-1 group-title="FreeNetTV",MEHZAM PLUS
+#EXTINF:-1 group-title="FreeNetTV",MEHZAM PLUS (LENKERAN)
 https://mehzamplus.zemmedya.online/hls/yayin/index.m3u8
 
 #EXTINF:-1 group-title="FreeNetTV",Rihat TV (ENG)
@@ -54,6 +52,9 @@ https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1ganjatv.m3u
 
 #EXTINF:-1 group-title="FreeNetTV",AZBRAIN CINEMA
 http://80.69.59.104:8090/index.m3u8/ulduz-tv.m3u8
+
+#EXTINF:-1 group-title="FreeNetTV",KN Music
+https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
 #EXTINF:-1 group-title="FreeNetTV",MAX TV
 https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="FreeNetTV",MUSIC AZERBAIJAN
@@ -72,6 +73,8 @@ https://tivi44.ozelip.com:3269/stream/play.m3u8
 #EXTINF:-1 group-title="FreeNetTV",SDM SİNEMA
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 group-title="FreeNetTV",CTV TR
+https://ctv.zemmedya.online/hls/yayin/index.m3u8
 #EXTINF:-1 group-title="FreeNetTV",TELEVOLE TV
 https://host.onlineradyotv.net:8081/televolemagazin/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="FreeNetTV",KRAL POP HD
@@ -96,9 +99,9 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 #EXTINF:-1 group-title="FreeNetTV",SLOW KARADENIZ
 https://yayin.slowkaradeniztv.com:3390/hybrid/play.m3u8
-#EXTINF:-1 group-title="FreeNetTV",Первый музыкальный HD
+#EXTINF:-1 group-title="FreeNetTV",1 MUZ HD RU
 http://rtmp.one.by:2300
-#EXTINF:-1 group-title="FreeNetTV",Первый музыкальный HD BY
+#EXTINF:-1 group-title="FreeNetTV",1 MUZ HD BY
 http://rtmp.one.by:1300
 #EXTINF:-1 group-title="FreeNetTV",PL-UHD
 http://185.97.73.187:11000/play/planeta4k/index.m3u8
