@@ -29,18 +29,13 @@ https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/dnet_eng.m3u
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/esma_eng.m3u8
 #EXTINF:-1 group-title="FreeNetTV",HACIQABUL TV AZƏRBAYCAN
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/hcqabultv.m3u8
-#EXTINF:-1 group-title="FreeNetTV",EGEMENLIK TV
-http://217.117.29.109/egemenli-k-mi-lleti-n-tv/stream.m3u8
+#EXTINF:-1 group-title="FreeNetTV",RihatTV
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/rihat_tv.m3u8
 
 #EXTINF:-1 group-title="FreeNetTV",MEHZAM TV (LENKERAN)
 http://165.140.240.173/live/kanal.m3u8
 #EXTINF:-1 group-title="FreeNetTV",MEHZAM PLUS (LENKERAN)
 https://mehzamplus.zemmedya.online/hls/yayin/index.m3u8
-
-#EXTINF:-1 group-title="FreeNetTV",Rihat TV (ENG)
-http://217.117.29.109/rihat-tv/stream.m3u8
-#EXTINF:-1 group-title="FreeNetTV",Rihat TV (ZM)
-https://zemmedya.com/srs-hls/live/RihatTv.m3u8
 
 #EXTINF:-1 group-title="FreeNetTV",TV 36
 https://zemmedya.online/tv36/hls/yayin/index.m3u8
